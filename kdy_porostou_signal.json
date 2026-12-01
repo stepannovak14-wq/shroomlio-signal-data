@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:58:18.832576+00:00",
+  "generated_at": "2026-12-01T15:58:19.017465+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.017,
@@ -10,7 +10,7 @@
         "qa_normal_m3s": 233,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.714,
+      "community_activity_0_1": 0.713,
       "community_source": {
         "posts_7d": 24,
         "species_keyword_hit_rate": 0.21,
@@ -26,7 +26,7 @@
         "qa_normal_m3s": 98,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.839,
+      "community_activity_0_1": 0.838,
       "community_source": {
         "posts_7d": 11,
         "species_keyword_hit_rate": 0.18,
@@ -74,7 +74,7 @@
         "qa_normal_m3s": 25.5,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.564,
+      "community_activity_0_1": 0.565,
       "community_source": {
         "posts_7d": 25,
         "species_keyword_hit_rate": 0.04,
