@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:58:18.309542+00:00",
+  "generated_at": "2026-12-01T20:58:18.253900+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.017,
@@ -10,7 +10,7 @@
         "qa_normal_m3s": 233,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.709,
+      "community_activity_0_1": 0.612,
       "community_source": {
         "posts_7d": 24,
         "species_keyword_hit_rate": 0.21,
@@ -26,10 +26,10 @@
         "qa_normal_m3s": 98,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.835,
+      "community_activity_0_1": 1.0,
       "community_source": {
-        "posts_7d": 11,
-        "species_keyword_hit_rate": 0.18,
+        "posts_7d": 12,
+        "species_keyword_hit_rate": 0.17,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
@@ -74,7 +74,7 @@
         "qa_normal_m3s": 25.5,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.565,
+      "community_activity_0_1": 0.489,
       "community_source": {
         "posts_7d": 25,
         "species_keyword_hit_rate": 0.04,
@@ -106,7 +106,7 @@
         "qa_normal_m3s": 23.1,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.073,
+      "community_activity_0_1": 0.063,
       "community_source": {
         "posts_7d": 27,
         "species_keyword_hit_rate": 0.15,
@@ -170,7 +170,7 @@
         "qa_normal_m3s": 14,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 1.0,
+      "community_activity_0_1": 0.865,
       "community_source": {
         "posts_7d": 19,
         "species_keyword_hit_rate": 0.11,
