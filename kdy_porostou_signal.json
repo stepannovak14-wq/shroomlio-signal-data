@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:58:19.261114+00:00",
+  "generated_at": "2026-12-02T03:58:18.465056+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": null,
@@ -18,7 +18,7 @@
       "chmu_source": {
         "gauge": "Praha-Zbraslav",
         "river": "Vltava",
-        "q_now_m3s": 20.51357,
+        "q_now_m3s": 24.45391,
         "qa_normal_m3s": 98,
         "reference_period": "1991 - 2020"
       },
@@ -34,7 +34,7 @@
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 7.74,
+        "q_now_m3s": 8.16,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -82,11 +82,11 @@
       }
     },
     "liberecky": {
-      "chmu_wetness_0_1": 0.252,
+      "chmu_wetness_0_1": 0.234,
       "chmu_source": {
         "gauge": "Tuřice-Předměřice",
         "river": "Jizera",
-        "q_now_m3s": 10.47039,
+        "q_now_m3s": 10.1892,
         "qa_normal_m3s": 23.1,
         "reference_period": "1991 - 2020"
       },
@@ -122,11 +122,11 @@
       }
     },
     "vysocina": {
-      "chmu_wetness_0_1": 0.09,
+      "chmu_wetness_0_1": 0.107,
       "chmu_source": {
         "gauge": "Třebíč-Ptáčov",
         "river": "Jihlava",
-        "q_now_m3s": 1.35473,
+        "q_now_m3s": 1.44056,
         "qa_normal_m3s": 4.98,
         "reference_period": "1991 - 2020"
       },
