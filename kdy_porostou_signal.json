@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:58:15.497120+00:00",
+  "generated_at": "2026-12-14T16:58:13.806189+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.225,
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.049,
+      "chmu_wetness_0_1": 0.116,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 10.3,
+        "q_now_m3s": 11.54,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -82,11 +82,11 @@
       }
     },
     "ustecky": {
-      "chmu_wetness_0_1": 0.393,
+      "chmu_wetness_0_1": 0.421,
       "chmu_source": {
         "gauge": "Trmice",
         "river": "Bílina",
-        "q_now_m3s": 4.20711,
+        "q_now_m3s": 4.35192,
         "qa_normal_m3s": 5.91,
         "reference_period": "1991 - 2020"
       },
@@ -130,11 +130,11 @@
       }
     },
     "pardubicky": {
-      "chmu_wetness_0_1": 0.556,
+      "chmu_wetness_0_1": 0.52,
       "chmu_source": {
         "gauge": "Přelouč",
         "river": "Labe",
-        "q_now_m3s": 41.63535,
+        "q_now_m3s": 38.66268,
         "qa_normal_m3s": 53.5,
         "reference_period": "1991 - 2020"
       },
@@ -162,11 +162,11 @@
       }
     },
     "jihomoravsky": {
-      "chmu_wetness_0_1": 0.207,
+      "chmu_wetness_0_1": 0.187,
       "chmu_source": {
         "gauge": "Židlochovice",
         "river": "Svratka",
-        "q_now_m3s": 6.89724,
+        "q_now_m3s": 6.70288,
         "qa_normal_m3s": 14,
         "reference_period": "1991 - 2020"
       },
@@ -178,11 +178,11 @@
       }
     },
     "olomoucky": {
-      "chmu_wetness_0_1": 0.284,
+      "chmu_wetness_0_1": 0.301,
       "chmu_source": {
         "gauge": "Olomouc-Nové Sady",
         "river": "Morava",
-        "q_now_m3s": 10.65477,
+        "q_now_m3s": 11.04216,
         "qa_normal_m3s": 24.5,
         "reference_period": "1991 - 2020"
       },
