@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:58:18.343117+00:00",
+  "generated_at": "2026-12-14T12:58:19.230007+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.178,
@@ -10,7 +10,7 @@
         "qa_normal_m3s": 233,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.349,
+      "community_activity_0_1": 0.35,
       "community_source": {
         "posts_7d": 25,
         "species_keyword_hit_rate": 0.2,
@@ -22,11 +22,11 @@
       "chmu_source": {
         "gauge": "Praha-Zbraslav",
         "river": "Vltava",
-        "q_now_m3s": 30.36673,
+        "q_now_m3s": 28.39548,
         "qa_normal_m3s": 98,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.687,
+      "community_activity_0_1": 0.688,
       "community_source": {
         "posts_7d": 13,
         "species_keyword_hit_rate": 0.15,
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.092,
+      "chmu_wetness_0_1": 0.03,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 11.13,
+        "q_now_m3s": 9.94,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -66,11 +66,11 @@
       }
     },
     "karlovarsky": {
-      "chmu_wetness_0_1": 0.838,
+      "chmu_wetness_0_1": 0.842,
       "chmu_source": {
         "gauge": "Karlovy Vary-Drahovice",
         "river": "Ohře",
-        "q_now_m3s": 40.89704,
+        "q_now_m3s": 41.77569,
         "qa_normal_m3s": 25.5,
         "reference_period": "1991 - 2020"
       },
@@ -130,11 +130,11 @@
       }
     },
     "pardubicky": {
-      "chmu_wetness_0_1": 0.47,
+      "chmu_wetness_0_1": 0.583,
       "chmu_source": {
         "gauge": "Přelouč",
         "river": "Labe",
-        "q_now_m3s": 35.06924,
+        "q_now_m3s": 43.92197,
         "qa_normal_m3s": 53.5,
         "reference_period": "1991 - 2020"
       },
@@ -178,11 +178,11 @@
       }
     },
     "olomoucky": {
-      "chmu_wetness_0_1": 0.284,
+      "chmu_wetness_0_1": 0.268,
       "chmu_source": {
         "gauge": "Olomouc-Nové Sady",
         "river": "Morava",
-        "q_now_m3s": 10.65477,
+        "q_now_m3s": 10.27302,
         "qa_normal_m3s": 24.5,
         "reference_period": "1991 - 2020"
       },
@@ -194,11 +194,11 @@
       }
     },
     "zlinsky": {
-      "chmu_wetness_0_1": 0.37,
+      "chmu_wetness_0_1": 0.376,
       "chmu_source": {
         "gauge": "Strážnice",
         "river": "Morava",
-        "q_now_m3s": 27.25982,
+        "q_now_m3s": 27.69619,
         "qa_normal_m3s": 54.7,
         "reference_period": "1991 - 2020"
       },
