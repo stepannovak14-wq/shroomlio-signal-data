@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:58:18.959489+00:00",
+  "generated_at": "2026-12-14T14:58:13.942030+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.225,
@@ -10,10 +10,10 @@
         "qa_normal_m3s": 233,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.35,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 25,
-        "species_keyword_hit_rate": 0.2,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
@@ -26,154 +26,154 @@
         "qa_normal_m3s": 98,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.689,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 13,
-        "species_keyword_hit_rate": 0.15,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.003,
+      "chmu_wetness_0_1": 0.055,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 6.3,
+        "q_now_m3s": 10.42,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 25,
-        "species_keyword_hit_rate": 0.08,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "plzensky": {
-      "chmu_wetness_0_1": 0.126,
+      "chmu_wetness_0_1": 0.167,
       "chmu_source": {
         "gauge": "Plzeň-Bílá Hora",
         "river": "Berounka",
-        "q_now_m3s": 5.98926,
+        "q_now_m3s": 6.56357,
         "qa_normal_m3s": 17.5,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 22,
-        "species_keyword_hit_rate": 0.09,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "karlovarsky": {
-      "chmu_wetness_0_1": 0.85,
+      "chmu_wetness_0_1": 0.863,
       "chmu_source": {
         "gauge": "Karlovy Vary-Drahovice",
         "river": "Ohře",
-        "q_now_m3s": 43.55209,
+        "q_now_m3s": 46.2644,
         "qa_normal_m3s": 25.5,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.362,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 25,
-        "species_keyword_hit_rate": 0.04,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "ustecky": {
-      "chmu_wetness_0_1": 0.338,
+      "chmu_wetness_0_1": 0.365,
       "chmu_source": {
         "gauge": "Trmice",
         "river": "Bílina",
-        "q_now_m3s": 3.92677,
+        "q_now_m3s": 4.06539,
         "qa_normal_m3s": 5.91,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 15,
-        "species_keyword_hit_rate": 0.2,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "liberecky": {
-      "chmu_wetness_0_1": 0.699,
+      "chmu_wetness_0_1": 0.707,
       "chmu_source": {
         "gauge": "Tuřice-Předměřice",
         "river": "Jizera",
-        "q_now_m3s": 24.59066,
+        "q_now_m3s": 25.04773,
         "qa_normal_m3s": 23.1,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 27,
-        "species_keyword_hit_rate": 0.15,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "kralovehradecky": {
-      "chmu_wetness_0_1": 0.6,
+      "chmu_wetness_0_1": 0.594,
       "chmu_source": {
         "gauge": "Němčice",
         "river": "Labe",
-        "q_now_m3s": 34.74771,
+        "q_now_m3s": 34.24665,
         "qa_normal_m3s": 41.8,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 19,
-        "species_keyword_hit_rate": 0.05,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "pardubicky": {
-      "chmu_wetness_0_1": 0.592,
+      "chmu_wetness_0_1": 0.583,
       "chmu_source": {
         "gauge": "Přelouč",
         "river": "Labe",
-        "q_now_m3s": 44.69506,
+        "q_now_m3s": 43.92197,
         "qa_normal_m3s": 53.5,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 20,
-        "species_keyword_hit_rate": 0.05,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "vysocina": {
-      "chmu_wetness_0_1": 0.536,
+      "chmu_wetness_0_1": 0.52,
       "chmu_source": {
         "gauge": "Třebíč-Ptáčov",
         "river": "Jihlava",
-        "q_now_m3s": 3.48188,
+        "q_now_m3s": 3.35359,
         "qa_normal_m3s": 4.98,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 27,
-        "species_keyword_hit_rate": 0.22,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "jihomoravsky": {
-      "chmu_wetness_0_1": 0.093,
+      "chmu_wetness_0_1": 0.169,
       "chmu_source": {
         "gauge": "Židlochovice",
         "river": "Svratka",
-        "q_now_m3s": 5.64803,
+        "q_now_m3s": 6.51396,
         "qa_normal_m3s": 14,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 1.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 20,
-        "species_keyword_hit_rate": 0.15,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
@@ -186,26 +186,26 @@
         "qa_normal_m3s": 24.5,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 13,
-        "species_keyword_hit_rate": 0.23,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
     "zlinsky": {
-      "chmu_wetness_0_1": 0.376,
+      "chmu_wetness_0_1": 0.383,
       "chmu_source": {
         "gauge": "Strážnice",
         "river": "Morava",
-        "q_now_m3s": 27.69619,
+        "q_now_m3s": 28.1332,
         "qa_normal_m3s": 54.7,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 28,
-        "species_keyword_hit_rate": 0.07,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     },
@@ -218,10 +218,10 @@
         "qa_normal_m3s": 12.5,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.0,
+      "community_activity_0_1": null,
       "community_source": {
-        "posts_7d": 13,
-        "species_keyword_hit_rate": 0.15,
+        "posts_7d": null,
+        "species_keyword_hit_rate": null,
         "provider": "nahouby.cz/kde-rostou"
       }
     }
