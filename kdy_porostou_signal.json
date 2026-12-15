@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:58:14.821356+00:00",
+  "generated_at": "2026-12-15T18:58:13.733249+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.237,
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.184,
+      "chmu_wetness_0_1": 0.2,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 12.7,
+        "q_now_m3s": 12.97,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -130,11 +130,11 @@
       }
     },
     "pardubicky": {
-      "chmu_wetness_0_1": 0.547,
+      "chmu_wetness_0_1": 0.565,
       "chmu_source": {
         "gauge": "Přelouč",
         "river": "Labe",
-        "q_now_m3s": 40.88402,
+        "q_now_m3s": 42.39211,
         "qa_normal_m3s": 53.5,
         "reference_period": "1991 - 2020"
       },
@@ -146,11 +146,11 @@
       }
     },
     "vysocina": {
-      "chmu_wetness_0_1": 0.656,
+      "chmu_wetness_0_1": 0.67,
       "chmu_source": {
         "gauge": "Třebíč-Ptáčov",
         "river": "Jihlava",
-        "q_now_m3s": 4.53288,
+        "q_now_m3s": 4.66734,
         "qa_normal_m3s": 4.98,
         "reference_period": "1991 - 2020"
       },
@@ -162,11 +162,11 @@
       }
     },
     "jihomoravsky": {
-      "chmu_wetness_0_1": 0.187,
+      "chmu_wetness_0_1": 0.169,
       "chmu_source": {
         "gauge": "Židlochovice",
         "river": "Svratka",
-        "q_now_m3s": 6.70288,
+        "q_now_m3s": 6.51396,
         "qa_normal_m3s": 14,
         "reference_period": "1991 - 2020"
       },
@@ -178,11 +178,11 @@
       }
     },
     "olomoucky": {
-      "chmu_wetness_0_1": 0.416,
+      "chmu_wetness_0_1": 0.4,
       "chmu_source": {
         "gauge": "Olomouc-Nové Sady",
         "river": "Morava",
-        "q_now_m3s": 13.79914,
+        "q_now_m3s": 13.40215,
         "qa_normal_m3s": 24.5,
         "reference_period": "1991 - 2020"
       },
@@ -194,11 +194,11 @@
       }
     },
     "zlinsky": {
-      "chmu_wetness_0_1": 0.376,
+      "chmu_wetness_0_1": 0.383,
       "chmu_source": {
         "gauge": "Strážnice",
         "river": "Morava",
-        "q_now_m3s": 27.69619,
+        "q_now_m3s": 28.1332,
         "qa_normal_m3s": 54.7,
         "reference_period": "1991 - 2020"
       },
