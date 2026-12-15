@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:58:13.862229+00:00",
+  "generated_at": "2026-12-15T07:58:13.714602+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": null,
@@ -30,11 +30,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.132,
+      "chmu_wetness_0_1": 0.191,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 11.82,
+        "q_now_m3s": 12.82,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -66,7 +66,7 @@
       "chmu_source": {
         "gauge": "Karlovy Vary-Drahovice",
         "river": "Ohře",
-        "q_now_m3s": 61.69726,
+        "q_now_m3s": 63.7409,
         "qa_normal_m3s": 25.5,
         "reference_period": "1991 - 2020"
       },
@@ -94,11 +94,11 @@
       }
     },
     "liberecky": {
-      "chmu_wetness_0_1": 0.774,
+      "chmu_wetness_0_1": 0.769,
       "chmu_source": {
         "gauge": "Tuřice-Předměřice",
         "river": "Jizera",
-        "q_now_m3s": 29.83834,
+        "q_now_m3s": 29.34188,
         "qa_normal_m3s": 23.1,
         "reference_period": "1991 - 2020"
       },
@@ -110,11 +110,11 @@
       }
     },
     "kralovehradecky": {
-      "chmu_wetness_0_1": 0.623,
+      "chmu_wetness_0_1": 0.617,
       "chmu_source": {
         "gauge": "Němčice",
         "river": "Labe",
-        "q_now_m3s": 36.76987,
+        "q_now_m3s": 36.26165,
         "qa_normal_m3s": 41.8,
         "reference_period": "1991 - 2020"
       },
@@ -142,11 +142,11 @@
       }
     },
     "vysocina": {
-      "chmu_wetness_0_1": 0.6,
+      "chmu_wetness_0_1": 0.628,
       "chmu_source": {
         "gauge": "Třebíč-Ptáčov",
         "river": "Jihlava",
-        "q_now_m3s": 4.0019,
+        "q_now_m3s": 4.26602,
         "qa_normal_m3s": 4.98,
         "reference_period": "1991 - 2020"
       },
