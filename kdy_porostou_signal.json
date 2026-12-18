@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:58:14.566023+00:00",
+  "generated_at": "2026-12-18T00:58:14.189977+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.464,
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.067,
+      "chmu_wetness_0_1": 0.063,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 10.64,
+        "q_now_m3s": 10.58,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -50,11 +50,11 @@
       }
     },
     "plzensky": {
-      "chmu_wetness_0_1": 0.305,
+      "chmu_wetness_0_1": 0.284,
       "chmu_source": {
         "gauge": "Plzeň-Bílá Hora",
         "river": "Berounka",
-        "q_now_m3s": 8.30279,
+        "q_now_m3s": 8.01122,
         "qa_normal_m3s": 17.5,
         "reference_period": "1991 - 2020"
       },
@@ -98,11 +98,11 @@
       }
     },
     "liberecky": {
-      "chmu_wetness_0_1": 0.916,
+      "chmu_wetness_0_1": 0.913,
       "chmu_source": {
         "gauge": "Tuřice-Předměřice",
         "river": "Jizera",
-        "q_now_m3s": 49.86257,
+        "q_now_m3s": 49.28235,
         "qa_normal_m3s": 23.1,
         "reference_period": "1991 - 2020"
       },
