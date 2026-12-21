@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:58:25.431516+00:00",
+  "generated_at": "2026-12-21T13:58:26.571440+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.464,
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.065,
+      "chmu_wetness_0_1": 0.027,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 10.61,
+        "q_now_m3s": 9.89,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -82,11 +82,11 @@
       }
     },
     "ustecky": {
-      "chmu_wetness_0_1": 0.269,
+      "chmu_wetness_0_1": 0.248,
       "chmu_source": {
         "gauge": "Trmice",
         "river": "Bílina",
-        "q_now_m3s": 3.52944,
+        "q_now_m3s": 3.40318,
         "qa_normal_m3s": 5.91,
         "reference_period": "1991 - 2020"
       },
@@ -102,7 +102,7 @@
       "chmu_source": {
         "gauge": "Tuřice-Předměřice",
         "river": "Jizera",
-        "q_now_m3s": 61.39299,
+        "q_now_m3s": 63.68218,
         "qa_normal_m3s": 23.1,
         "reference_period": "1991 - 2020"
       },
@@ -114,11 +114,11 @@
       }
     },
     "kralovehradecky": {
-      "chmu_wetness_0_1": 0.858,
+      "chmu_wetness_0_1": 0.86,
       "chmu_source": {
         "gauge": "Němčice",
         "river": "Labe",
-        "q_now_m3s": 72.39819,
+        "q_now_m3s": 73.02102,
         "qa_normal_m3s": 41.8,
         "reference_period": "1991 - 2020"
       },
@@ -162,15 +162,15 @@
       }
     },
     "jihomoravsky": {
-      "chmu_wetness_0_1": 0.085,
+      "chmu_wetness_0_1": 0.136,
       "chmu_source": {
         "gauge": "Židlochovice",
         "river": "Svratka",
-        "q_now_m3s": 5.48582,
+        "q_now_m3s": 6.15248,
         "qa_normal_m3s": 14,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.813,
+      "community_activity_0_1": 0.815,
       "community_source": {
         "posts_7d": 20,
         "species_keyword_hit_rate": 0.15,
@@ -194,11 +194,11 @@
       }
     },
     "zlinsky": {
-      "chmu_wetness_0_1": 0.822,
+      "chmu_wetness_0_1": 0.803,
       "chmu_source": {
         "gauge": "Strážnice",
         "river": "Morava",
-        "q_now_m3s": 82.64881,
+        "q_now_m3s": 78.07776,
         "qa_normal_m3s": 54.7,
         "reference_period": "1991 - 2020"
       },
@@ -210,11 +210,11 @@
       }
     },
     "moravskoslezsky": {
-      "chmu_wetness_0_1": 0.645,
+      "chmu_wetness_0_1": 0.66,
       "chmu_source": {
         "gauge": "Svinov",
         "river": "Odra",
-        "q_now_m3s": 9.74173,
+        "q_now_m3s": 10.11172,
         "qa_normal_m3s": 12.5,
         "reference_period": "1991 - 2020"
       },
