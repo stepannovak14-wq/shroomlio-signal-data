@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:58:28.744097+00:00",
+  "generated_at": "2026-12-22T23:58:20.006462+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.622,
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.04,
+      "chmu_wetness_0_1": 0.048,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 10.14,
+        "q_now_m3s": 10.28,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -50,11 +50,11 @@
       }
     },
     "plzensky": {
-      "chmu_wetness_0_1": 0.126,
+      "chmu_wetness_0_1": 0.105,
       "chmu_source": {
         "gauge": "Plzeň-Bílá Hora",
         "river": "Berounka",
-        "q_now_m3s": 5.98926,
+        "q_now_m3s": 5.70313,
         "qa_normal_m3s": 17.5,
         "reference_period": "1991 - 2020"
       },
@@ -114,11 +114,11 @@
       }
     },
     "kralovehradecky": {
-      "chmu_wetness_0_1": 0.867,
+      "chmu_wetness_0_1": 0.866,
       "chmu_source": {
         "gauge": "Němčice",
         "river": "Labe",
-        "q_now_m3s": 75.53026,
+        "q_now_m3s": 74.90026,
         "qa_normal_m3s": 41.8,
         "reference_period": "1991 - 2020"
       },
@@ -162,15 +162,15 @@
       }
     },
     "jihomoravsky": {
-      "chmu_wetness_0_1": 0.093,
+      "chmu_wetness_0_1": 0.085,
       "chmu_source": {
         "gauge": "Židlochovice",
         "river": "Svratka",
-        "q_now_m3s": 5.64803,
+        "q_now_m3s": 5.48582,
         "qa_normal_m3s": 14,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.862,
+      "community_activity_0_1": 0.863,
       "community_source": {
         "posts_7d": 20,
         "species_keyword_hit_rate": 0.15,
@@ -194,11 +194,11 @@
       }
     },
     "zlinsky": {
-      "chmu_wetness_0_1": 0.854,
+      "chmu_wetness_0_1": 0.852,
       "chmu_source": {
         "gauge": "Strážnice",
         "river": "Morava",
-        "q_now_m3s": 94.5654,
+        "q_now_m3s": 93.51576,
         "qa_normal_m3s": 54.7,
         "reference_period": "1991 - 2020"
       },
@@ -210,11 +210,11 @@
       }
     },
     "moravskoslezsky": {
-      "chmu_wetness_0_1": 0.816,
+      "chmu_wetness_0_1": 0.823,
       "chmu_source": {
         "gauge": "Svinov",
         "river": "Odra",
-        "q_now_m3s": 17.2007,
+        "q_now_m3s": 17.61837,
         "qa_normal_m3s": 12.5,
         "reference_period": "1991 - 2020"
       },
