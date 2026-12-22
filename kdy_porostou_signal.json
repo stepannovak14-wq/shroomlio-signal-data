@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:58:36.730949+00:00",
+  "generated_at": "2026-12-22T12:58:41.832686+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.572,
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.029,
+      "chmu_wetness_0_1": 0.033,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 9.93,
+        "q_now_m3s": 10,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -50,11 +50,11 @@
       }
     },
     "plzensky": {
-      "chmu_wetness_0_1": 0.19,
+      "chmu_wetness_0_1": 0.167,
       "chmu_source": {
         "gauge": "Plzeň-Bílá Hora",
         "river": "Berounka",
-        "q_now_m3s": 6.85174,
+        "q_now_m3s": 6.56357,
         "qa_normal_m3s": 17.5,
         "reference_period": "1991 - 2020"
       },
@@ -102,7 +102,7 @@
       "chmu_source": {
         "gauge": "Tuřice-Předměřice",
         "river": "Jizera",
-        "q_now_m3s": 62.53829,
+        "q_now_m3s": 61.39299,
         "qa_normal_m3s": 23.1,
         "reference_period": "1991 - 2020"
       },
@@ -170,7 +170,7 @@
         "qa_normal_m3s": 14,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.845,
+      "community_activity_0_1": 0.846,
       "community_source": {
         "posts_7d": 20,
         "species_keyword_hit_rate": 0.15,
@@ -178,11 +178,11 @@
       }
     },
     "olomoucky": {
-      "chmu_wetness_0_1": 0.753,
+      "chmu_wetness_0_1": 0.747,
       "chmu_source": {
         "gauge": "Olomouc-Nové Sady",
         "river": "Morava",
-        "q_now_m3s": 29.88305,
+        "q_now_m3s": 29.42733,
         "qa_normal_m3s": 24.5,
         "reference_period": "1991 - 2020"
       },
@@ -194,11 +194,11 @@
       }
     },
     "zlinsky": {
-      "chmu_wetness_0_1": 0.85,
+      "chmu_wetness_0_1": 0.852,
       "chmu_source": {
         "gauge": "Strážnice",
         "river": "Morava",
-        "q_now_m3s": 92.46868,
+        "q_now_m3s": 93.51576,
         "qa_normal_m3s": 54.7,
         "reference_period": "1991 - 2020"
       },
