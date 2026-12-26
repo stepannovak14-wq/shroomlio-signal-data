@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:58:22.888111+00:00",
+  "generated_at": "2026-12-26T22:58:19.953027+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.611,
@@ -50,15 +50,15 @@
       }
     },
     "plzensky": {
-      "chmu_wetness_0_1": 0.757,
+      "chmu_wetness_0_1": 0.75,
       "chmu_source": {
         "gauge": "Plzeň-Bílá Hora",
         "river": "Berounka",
-        "q_now_m3s": 19.92404,
+        "q_now_m3s": 19.54788,
         "qa_normal_m3s": 17.5,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.979,
+      "community_activity_0_1": 0.978,
       "community_source": {
         "posts_7d": 22,
         "species_keyword_hit_rate": 0.14,
@@ -102,7 +102,7 @@
       "chmu_source": {
         "gauge": "Tuřice-Předměřice",
         "river": "Jizera",
-        "q_now_m3s": 52.75837,
+        "q_now_m3s": 52.17991,
         "qa_normal_m3s": 23.1,
         "reference_period": "1991 - 2020"
       },
@@ -114,11 +114,11 @@
       }
     },
     "kralovehradecky": {
-      "chmu_wetness_0_1": 0.852,
+      "chmu_wetness_0_1": 0.851,
       "chmu_source": {
         "gauge": "Němčice",
         "river": "Labe",
-        "q_now_m3s": 70.54044,
+        "q_now_m3s": 69.92477,
         "qa_normal_m3s": 41.8,
         "reference_period": "1991 - 2020"
       },
@@ -194,11 +194,11 @@
       }
     },
     "zlinsky": {
-      "chmu_wetness_0_1": 0.743,
+      "chmu_wetness_0_1": 0.747,
       "chmu_source": {
         "gauge": "Strážnice",
         "river": "Morava",
-        "q_now_m3s": 64.67496,
+        "q_now_m3s": 65.16306,
         "qa_normal_m3s": 54.7,
         "reference_period": "1991 - 2020"
       },
