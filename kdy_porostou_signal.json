@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:58:18.597037+00:00",
+  "generated_at": "2026-12-28T00:58:18.622651+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.622,
@@ -10,7 +10,7 @@
         "qa_normal_m3s": 233,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.101,
+      "community_activity_0_1": 0.1,
       "community_source": {
         "posts_7d": 24,
         "species_keyword_hit_rate": 0.17,
@@ -26,7 +26,7 @@
         "qa_normal_m3s": 98,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.697,
+      "community_activity_0_1": 0.696,
       "community_source": {
         "posts_7d": 14,
         "species_keyword_hit_rate": 0.14,
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.128,
+      "chmu_wetness_0_1": 0.119,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 11.75,
+        "q_now_m3s": 11.59,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -130,11 +130,11 @@
       }
     },
     "pardubicky": {
-      "chmu_wetness_0_1": 0.771,
+      "chmu_wetness_0_1": 0.776,
       "chmu_source": {
         "gauge": "Přelouč",
         "river": "Labe",
-        "q_now_m3s": 69.48111,
+        "q_now_m3s": 70.41741,
         "qa_normal_m3s": 53.5,
         "reference_period": "1991 - 2020"
       },
@@ -154,7 +154,7 @@
         "qa_normal_m3s": 4.98,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.565,
+      "community_activity_0_1": 0.566,
       "community_source": {
         "posts_7d": 28,
         "species_keyword_hit_rate": 0.25,
