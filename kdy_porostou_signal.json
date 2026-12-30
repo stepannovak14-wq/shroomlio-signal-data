@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:58:18.981639+00:00",
+  "generated_at": "2026-12-30T03:58:20.209511+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": null,
@@ -30,11 +30,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.186,
+      "chmu_wetness_0_1": 0.176,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 12.74,
+        "q_now_m3s": 12.57,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -150,7 +150,7 @@
         "qa_normal_m3s": 4.98,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.572,
+      "community_activity_0_1": 0.573,
       "community_source": {
         "posts_7d": 28,
         "species_keyword_hit_rate": 0.25,
@@ -166,7 +166,7 @@
         "qa_normal_m3s": 14,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.218,
+      "community_activity_0_1": 0.217,
       "community_source": {
         "posts_7d": 20,
         "species_keyword_hit_rate": 0.15,
