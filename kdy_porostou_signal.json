@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:58:25.353868+00:00",
+  "generated_at": "2026-12-30T17:58:18.439177+00:00",
   "kraje": {
     "praha": {
       "chmu_wetness_0_1": 0.6,
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.155,
+      "chmu_wetness_0_1": 0.07,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 12.21,
+        "q_now_m3s": 10.7,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -50,11 +50,11 @@
       }
     },
     "plzensky": {
-      "chmu_wetness_0_1": 0.741,
+      "chmu_wetness_0_1": 0.732,
       "chmu_source": {
         "gauge": "Plzeň-Bílá Hora",
         "river": "Berounka",
-        "q_now_m3s": 19.17434,
+        "q_now_m3s": 18.80341,
         "qa_normal_m3s": 17.5,
         "reference_period": "1991 - 2020"
       },
@@ -178,11 +178,11 @@
       }
     },
     "olomoucky": {
-      "chmu_wetness_0_1": 0.685,
+      "chmu_wetness_0_1": 0.68,
       "chmu_source": {
         "gauge": "Olomouc-Nové Sady",
         "river": "Morava",
-        "q_now_m3s": 24.93917,
+        "q_now_m3s": 24.50456,
         "qa_normal_m3s": 24.5,
         "reference_period": "1991 - 2020"
       },
@@ -210,11 +210,11 @@
       }
     },
     "moravskoslezsky": {
-      "chmu_wetness_0_1": 0.587,
+      "chmu_wetness_0_1": 0.57,
       "chmu_source": {
         "gauge": "Svinov",
         "river": "Odra",
-        "q_now_m3s": 8.28686,
+        "q_now_m3s": 7.92942,
         "qa_normal_m3s": 12.5,
         "reference_period": "1991 - 2020"
       },
