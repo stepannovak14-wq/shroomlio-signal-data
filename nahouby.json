@@ -1,5 +1,5 @@
 {
- "stazeno": "2027-01-01T03:40:41.087Z",
+ "stazeno": "2027-01-01T20:41:56.332Z",
  "zdroj": "nahouby.cz",
  "dny": 60,
  "kraje": {
@@ -34,12 +34,13 @@
    "posledni": "2026-11-12"
   },
   "moravskoslezsky": {
-   "celkem": 3,
+   "celkem": 6,
    "druhy": {
+    "Čirůvka": 1,
     "Flammulina velutipes": 3,
     "Pleurotus ostreatus": 2
    },
-   "posledni": "2026-12-26"
+   "posledni": "2027-01-01"
   },
   "pardubicky": {
    "celkem": 1,
@@ -145,6 +146,14 @@
     "stredocesky": 1
    }
   },
+  "Čirůvka": {
+   "celkem": 2,
+   "posledni": "2027-01-01",
+   "kraje": {
+    "moravskoslezsky": 1,
+    "stredocesky": 1
+   }
+  },
   "Flammulina velutipes": {
    "celkem": 6,
    "posledni": "2026-12-27",
@@ -177,13 +186,6 @@
    }
   },
   "Clitocybe nebularis": {
-   "celkem": 1,
-   "posledni": "2026-11-17",
-   "kraje": {
-    "stredocesky": 1
-   }
-  },
-  "Čirůvka": {
    "celkem": 1,
    "posledni": "2026-11-17",
    "kraje": {
