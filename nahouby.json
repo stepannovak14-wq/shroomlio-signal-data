@@ -1,5 +1,5 @@
 {
- "stazeno": "2026-12-31T18:03:59.647Z",
+ "stazeno": "2027-01-01T03:40:41.087Z",
  "zdroj": "nahouby.cz",
  "dny": 60,
  "kraje": {
@@ -62,20 +62,25 @@
    "posledni": "2026-12-28"
   },
   "stredocesky": {
-   "celkem": 17,
+   "celkem": 14,
    "druhy": {
-    "Pleurotus ostreatus": 7,
+    "Pleurotus ostreatus": 6,
     "Boletus edulis": 1,
     "Křemenáč": 1,
     "Sparassis crispa": 1,
     "Flammulina velutipes": 1,
     "Lepista nuda": 1,
     "Clitocybe nebularis": 1,
-    "Hřib": 2,
+    "Hřib": 1,
     "Čirůvka": 1,
     "Auricularia auricula-judae": 1
    },
    "posledni": "2026-12-27"
+  },
+  "ustecky": {
+   "celkem": 1,
+   "druhy": {},
+   "posledni": "2026-12-31"
   },
   "vysocina": {
    "celkem": 2,
@@ -108,12 +113,12 @@
    }
   },
   "Pleurotus ostreatus": {
-   "celkem": 10,
+   "celkem": 9,
    "posledni": "2026-12-27",
    "kraje": {
     "jihomoravsky": 1,
     "moravskoslezsky": 2,
-    "stredocesky": 7
+    "stredocesky": 6
    }
   },
   "Kozák": {
@@ -125,11 +130,11 @@
    }
   },
   "Hřib": {
-   "celkem": 4,
+   "celkem": 3,
    "posledni": "2026-11-17",
    "kraje": {
     "kralovehradecky": 2,
-    "stredocesky": 2
+    "stredocesky": 1
    }
   },
   "Křemenáč": {
