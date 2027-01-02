@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T12:58:19.459933+00:00",
+  "generated_at": "2027-01-02T13:58:21.142004+00:00",
   "kraje": {
     "praha": {
-      "chmu_wetness_0_1": 0.555,
+      "chmu_wetness_0_1": 0.548,
       "chmu_source": {
         "gauge": "Mělník",
         "river": "Labe",
-        "q_now_m3s": 185,
+        "q_now_m3s": 183,
         "qa_normal_m3s": 233,
         "reference_period": "1991 - 2020"
       },
@@ -34,11 +34,11 @@
       }
     },
     "jihocesky": {
-      "chmu_wetness_0_1": 0.155,
+      "chmu_wetness_0_1": 0.014,
       "chmu_source": {
         "gauge": "České Budějovice",
         "river": "Vltava",
-        "q_now_m3s": 12.2,
+        "q_now_m3s": 8.94,
         "qa_normal_m3s": 25.6,
         "reference_period": "1991 - 2020"
       },
@@ -50,15 +50,15 @@
       }
     },
     "plzensky": {
-      "chmu_wetness_0_1": 0.679,
+      "chmu_wetness_0_1": 0.688,
       "chmu_source": {
         "gauge": "Plzeň-Bílá Hora",
         "river": "Berounka",
-        "q_now_m3s": 16.63262,
+        "q_now_m3s": 16.98789,
         "qa_normal_m3s": 17.5,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.393,
+      "community_activity_0_1": 0.392,
       "community_source": {
         "posts_7d": 22,
         "species_keyword_hit_rate": 0.14,
@@ -98,11 +98,11 @@
       }
     },
     "liberecky": {
-      "chmu_wetness_0_1": 0.874,
+      "chmu_wetness_0_1": 0.871,
       "chmu_source": {
         "gauge": "Tuřice-Předměřice",
         "river": "Jizera",
-        "q_now_m3s": 42.29231,
+        "q_now_m3s": 41.70957,
         "qa_normal_m3s": 23.1,
         "reference_period": "1991 - 2020"
       },
@@ -114,11 +114,11 @@
       }
     },
     "kralovehradecky": {
-      "chmu_wetness_0_1": 0.838,
+      "chmu_wetness_0_1": 0.833,
       "chmu_source": {
         "gauge": "Němčice",
         "river": "Labe",
-        "q_now_m3s": 65.66523,
+        "q_now_m3s": 64.46433,
         "qa_normal_m3s": 41.8,
         "reference_period": "1991 - 2020"
       },
@@ -162,15 +162,15 @@
       }
     },
     "jihomoravsky": {
-      "chmu_wetness_0_1": 0.085,
+      "chmu_wetness_0_1": 0.121,
       "chmu_source": {
         "gauge": "Židlochovice",
         "river": "Svratka",
-        "q_now_m3s": 5.48582,
+        "q_now_m3s": 5.9799,
         "qa_normal_m3s": 14,
         "reference_period": "1991 - 2020"
       },
-      "community_activity_0_1": 0.065,
+      "community_activity_0_1": 0.064,
       "community_source": {
         "posts_7d": 19,
         "species_keyword_hit_rate": 0.16,
