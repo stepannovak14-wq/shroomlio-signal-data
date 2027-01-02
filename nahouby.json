@@ -1,16 +1,16 @@
 {
- "stazeno": "2027-01-01T20:41:56.332Z",
+ "stazeno": "2027-01-02T03:41:13.608Z",
  "zdroj": "nahouby.cz",
  "dny": 60,
  "kraje": {
   "jihomoravsky": {
-   "celkem": 3,
+   "celkem": 4,
    "druhy": {
     "Lepista nuda": 1,
     "Auricularia auricula-judae": 1,
     "Pleurotus ostreatus": 1
    },
-   "posledni": "2026-12-13"
+   "posledni": "2027-01-01"
   },
   "karlovarsky": {
    "celkem": 1,
@@ -20,11 +20,10 @@
    "posledni": "2026-11-28"
   },
   "kralovehradecky": {
-   "celkem": 2,
+   "celkem": 1,
    "druhy": {
-    "Hřib": 2,
-    "Křemenáč": 2,
-    "Kozák": 1
+    "Hřib": 1,
+    "Křemenáč": 1
    },
    "posledni": "2026-11-05"
   },
@@ -63,9 +62,9 @@
    "posledni": "2026-12-28"
   },
   "stredocesky": {
-   "celkem": 14,
+   "celkem": 13,
    "druhy": {
-    "Pleurotus ostreatus": 6,
+    "Pleurotus ostreatus": 5,
     "Boletus edulis": 1,
     "Křemenáč": 1,
     "Sparassis crispa": 1,
@@ -114,35 +113,34 @@
    }
   },
   "Pleurotus ostreatus": {
-   "celkem": 9,
+   "celkem": 8,
    "posledni": "2026-12-27",
    "kraje": {
     "jihomoravsky": 1,
     "moravskoslezsky": 2,
-    "stredocesky": 6
+    "stredocesky": 5
    }
   },
   "Kozák": {
-   "celkem": 2,
+   "celkem": 1,
    "posledni": "2026-11-28",
    "kraje": {
-    "karlovarsky": 1,
-    "kralovehradecky": 1
+    "karlovarsky": 1
    }
   },
   "Hřib": {
-   "celkem": 3,
+   "celkem": 2,
    "posledni": "2026-11-17",
    "kraje": {
-    "kralovehradecky": 2,
+    "kralovehradecky": 1,
     "stredocesky": 1
    }
   },
   "Křemenáč": {
-   "celkem": 3,
+   "celkem": 2,
    "posledni": "2026-12-27",
    "kraje": {
-    "kralovehradecky": 2,
+    "kralovehradecky": 1,
     "stredocesky": 1
    }
   },
